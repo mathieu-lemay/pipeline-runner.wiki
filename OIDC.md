@@ -16,5 +16,5 @@ Steps to use OIDC
 1. Expose the public key with http. You can use a small server I made for this purpose: [pipeline-runner-oidc-server](https://github.com/RogueConsultingDev/pipeline-runner-oidc-server). To run it with docker:
     ```sh
     # Use public key and issuer from `pipeline-runner oidc-config`
-    docker run -e OIDC_SERVER_PUBLIC_KEY=<public-key> -e OIDC_SERVER_ISSUER=<issuer> rogueconsulting/pipeline-runner-oidc-server
+    docker run -e OIDC_SERVER_PUBLIC_KEY=<public-key> -e OIDC_SERVER_ISSUER=<issuer> rogueconsulting/pipeline-runner-oidc-server:1.0.0
     ```
