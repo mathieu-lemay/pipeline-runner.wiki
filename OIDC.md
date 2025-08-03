@@ -1,4 +1,5 @@
-:warning: This feature is not officially supported yet. Issues will be closed. :warning:
+> [!WARNING]
+This feature is not officially supported. Issues will be closed immediately.
 
 Steps to use OIDC
 1. Enable the feature flag:
